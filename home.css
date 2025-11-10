@@ -1,0 +1,500 @@
+* {
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+    font-family : 'Quicksand';
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+main {
+    height: 2250px;
+}
+
+/* Navigation Bar */
+
+header {
+    display: inline;
+    position: fixed;
+    top: 0px;
+    z-index: 999;
+    width: 100%;
+}
+
+nav {
+    display : flex;
+    flex-direction: row;
+    background-color: white;
+    height: 80px;
+    width: 100%;
+}
+
+nav .logo img {
+    height: 70px;
+    padding-left: 20px;
+    padding-top: 5px;
+}
+
+.nav-li {
+    display: flex;
+    padding-left: 50px;
+    padding-top: 35px;
+    width: 100%;
+}
+
+.nav-li li a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: black;
+}
+
+.nav-li li a:hover {
+    text-decoration: underline;
+}
+
+.nav-li li {
+    list-style: none;
+} 
+
+.button a, .button{
+    margin-left: 30px;
+    margin-top: 35px;
+    text-decoration: none;
+}
+
+.logreg {
+    position: absolute;
+    right: 20px;
+    top: 35px;
+}
+
+.logreg a {
+    color: black;
+    margin-right: 20px;   
+    text-decoration: none;
+}
+
+.dropdown {
+    margin-left: 20px;
+    border: 2px solid white;
+    font-size: 15px;
+    margin-bottom: 15px;
+    position: relative;
+    right: -5px;
+    top: -5px;
+}
+
+/* Navigation Bar End */
+
+/* home-page */
+/*start*/
+
+.start {
+    height: 20%;
+}
+
+.start img {
+    width: 100%;
+    object-fit: cover;
+    height: 610px;
+}
+
+.start-text-box {
+    display: flex;
+    justify-content: flex-end;
+    text-align: right;
+    position: absolute;
+    top: 170px;
+    width: 100%;
+}
+
+.start-text-box p {
+    font-family: 'Bebas Neue';
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 15px black;
+    font-size: 60px;
+    margin-right: 30px;
+    width: 700px;
+}
+
+.start-button {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 30px;
+}
+
+.start-button a {
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    top: 500px;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 50px;
+    text-align: center;
+    width: 250px;
+}
+
+.start-button a:hover {
+    background-color: white;
+    color: black;
+    transition: ease-in-out 0.15s
+}
+
+/*start-end*/
+/*page1*/
+.page1 .page1img{
+    position: absolute;
+    top: 600px;
+    width: 100%;
+    width: 100%;
+    object-fit: cover;
+    height: 390px;
+}
+
+.page1subject {
+    position: absolute;
+    z-index: 100;
+    top: 600px;
+    right: 0px;
+    height: 380px;
+}
+
+.page1-text-box {
+    display: flex;
+    justify-content: flex-start;
+    text-align: left;
+    position: absolute;
+    top: 700px;
+    width: 100%;
+}
+
+.page1-text-box p {
+    font-family: 'Quicksand';
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 15px black;
+    font-size: 35px;
+    margin-left: 30px;
+    width: 700px;
+}
+/*page2*/
+.page2 .page2img{
+    position: absolute;
+    top: 980px;
+    width: 100%;
+    width: 100%;
+    object-fit: cover;
+    height: 390px;
+}
+
+.page2subject {
+    position: absolute;
+    z-index: 100;
+    top: 990px;
+    left: 0px;
+    height: 380px;
+}
+
+.page2-text-box {
+    display: flex;
+    justify-content: flex-end;
+    text-align: justify;
+    position: absolute;
+    top: 1100px;
+    width: 100%;
+    padding-right: 30px;
+}
+
+.page2-title {
+    display: flex;
+    justify-content: flex-end;
+    position: absolute;
+    top: 1060px;
+    width: 100%;
+    padding-right: 30px;
+    color: white;
+    text-shadow: black 2px 2px 15px;
+}
+
+.page2-text-box p {
+    font-family: 'Quicksand';
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 15px black;
+    font-size: 30px;
+    width: 750px;
+}
+
+/* page3 */
+.page3 .page3img{
+    position: absolute;
+    top: 1370px;
+    width: 100%;
+    width: 100%;
+    object-fit: cover;
+    height: 390px;
+}
+
+.page3subject {
+    position: absolute;
+    z-index: 100;
+    top: 1380px;
+    right: 0px;
+    height: 380px;
+}
+
+.page3-text-box {
+    display: flex;
+    justify-content: flex-start;
+    text-align: justify;
+    position: absolute;
+    padding-left: 30px;
+    top: 1500px;
+    width: 100%;
+}
+
+.page3-title {
+    display: flex;
+    justify-content: flex-start;
+    position: absolute;
+    top: 1460px;
+    width: 100%;
+    padding-left: 30px;
+    color: white;
+    text-shadow: black 2px 2px 15px;
+}
+
+.page3-text-box p {
+    font-family: 'Quicksand';
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 15px black;
+    font-size: 25px;
+    width: 700px;
+}
+
+/* CTA */
+.ctaimg {
+    position: absolute;
+    top: 1760px;
+    object-fit: cover;
+    width: 100%;
+    height: 300px;
+}
+
+.cta .head-text {
+    text-shadow: 2px 2px 15px black;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    width: 100%;    
+    color: white;
+    top: 1850px;
+    z-index: 200;
+    font-size: clamp(10px, 2vw, 25px);
+    text-align: center;
+}
+
+.cta .button {
+    position: absolute;
+    width: 100%;
+    right: 0;
+    top: 1900px;
+    z-index: 200;
+    text-align: center;
+}
+
+.cta .button a {
+    color: black;
+    background-color: white;
+    font-weight: bold;
+    padding: 20px;
+    font-size: 25px;
+    border-radius: 50px;
+}
+
+.cta .button a:hover {
+    background-color: black;
+    color: white;
+    transition: ease-in-out 0.2s;
+}
+/* home-page end */
+
+/* footer */
+.line {
+    height: 20px;
+    background-color: black;
+    width: 100%;
+    position: absolute;
+    top: 2050px;
+}
+
+/* footer end */
+
+/* responsive */
+@media screen and (max-width: 1040px) {
+    .page1-text-box p {
+        width: 680px;
+    }
+}
+
+@media screen and (max-width: 950px) {
+    .start-text-box {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .start-text-box p {
+        font-size: 40px;
+        width: 570px;
+        margin-right: 0px;
+        padding: 30px;
+    }
+
+    .start-button {
+        justify-content: center;
+        margin-right: 0px;
+    }
+
+    .start-button a {
+        font-size: 20px;
+        padding: 10px;
+        top: 460px;
+    }
+
+    header {
+        font-size: 0px;
+    }
+
+    header .dropdown {
+        height: 0px;
+        width: 0px;
+    }
+
+    .page1subject {
+        height: 0px;
+    }
+
+    .page1-text-box {
+        top: 590px;
+        justify-content: center;
+    }
+
+    .page1-text-box p {
+        padding: 30px;
+        font-size: 41px;
+        width: 900px;
+        margin-left: 0px;
+    }
+
+    .page2subject {
+        height: 0px;
+    }
+
+    .page2-title {
+        text-align: center;
+        justify-content: center;
+        top: 995px;
+        padding-right: 0px;
+        font-size: clamp(20px, 4vw, 30px);
+    }
+
+    .page2-text-box {
+        top: 1050px;
+        padding-right: 0px;
+        justify-content: center;
+    }
+
+    .page2-text-box p {
+        padding: 30px;
+    }
+
+    .page3subject {
+        height: 0px;
+    }
+
+    .page3-title {
+        text-align: center;
+        justify-content: center;
+        top: 1395px;
+        padding-left: 0px;
+        font-size: clamp(20px, 4vw, 30px);
+    }
+
+    .page3-text-box {
+        top: 1440px;
+        padding-left: 0px;
+        text-align: justify;
+        justify-content: center;
+        padding-left: 0px;
+    }
+
+    .page3-text-box p {
+        padding: 30px;
+    }
+}
+
+@media screen and (max-width: 660px) {
+    main {
+        background-attachment: scroll;
+    }
+
+    .page1-text-box {
+        top: 600px;
+    }
+
+    .page1-text-box p {
+        padding: 30px;
+        font-size: 30px;
+        width: 500px;
+        margin-left: 0px;
+    }
+
+    .page2-text-box {
+        top: 1030px;
+    }
+
+    .page2-text-box p {
+        font-size: 22px;
+    }
+
+    .page3-text-box {
+        top: 1425px;
+    }
+
+    .page3-text-box p {
+        font-size: 20px;
+    }
+
+    .cta .button a {
+        margin-right: 30px;
+        font-size: 20px;
+        padding: 10px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .start-text-box p {
+        font-size: 30px;
+    }
+
+    .page2-text-box {
+        top: 1030px;
+    }
+
+    .page1-text-box p {
+        font-size: 25px;
+    }
+
+    .page2-text-box p {
+        font-size: 18px;
+    }
+
+     .page3-text-box p {
+        font-size: 18px;
+    }
+}
+/* responsive end */
